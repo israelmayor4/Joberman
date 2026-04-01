@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Profile</title>
+  <!-- <link rel="stylesheet" href="style.css"> -->
+</head>
+<body>
+
+  <div class="profile-card">
+
+    <!-- <img id="avatar" src="https://via.placeholder.com/120" alt="User Avatar"> -->
+
+    <h2 id="welcomeName">John Doe</h2>
+    <img id="avatar" src="" alt="">
+    <p id="email"></p>
+
+    <div class="skills">
+        <p><strong>Profession:</strong> <span id="profession"></span></p>
+      <p><strong>Primary Skill:</strong> <span id="primarySkill"></span></p>
+      <p><strong>Specific Skill:</strong> <span id="specificSkill"></span></p>
+    </div>
+
+  </div>
+
+  <button style="padding: 12px;" id="logoutBtn">Log Out</button>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-app.js";
+
+    import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-firestore.js";
+
+    import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js";
+    // TODO: Add SDKs for Firebase products that you want to use
+    // https://firebase.google.com/docs/web/setup#available-libraries
+
+    // Your web app's Firebase configuration
+    const firebaseConfig = {
+        apiKey: "AIzaSyDP-eWqV6o-I_vpWjwLy3_BMG3JvWxhWtU",
+        authDomain: "js-project-20686.firebaseapp.com",
+        projectId: "js-project-20686",
+        storageBucket: "js-project-20686.firebasestorage.app",
+        messagingSenderId: "174879293426",
+        appId: "1:174879293426:web:81025a483e3bac0a82f56b"
+    };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+
+    const auth = getAuth(app);
+
+    const db = getFirestore(app);
+
+    // Your elements
+    const welcomeName = document.getElementById("welcomeName");
+    const profileName = document.getElementById("profileName");
+    const email = document.getElementById('email');
+    const avatar = document.getElementById('avatar');
+    const profession = document.getElementById('profession');
+    const specificSkill = document.getElementById('specificSkill');
+    const primarySkill = document.getElementById('primarySkill');
+
+
+    // 🔐 Check user
+    onAuthStateChanged(auth, async (user) => {
+        if (!user) {
+            window.location.href = "signIn.html";
+        } else {
+            document.body.style.display = "block";
+
+            try {
+                // 🔥 Get user document
+                const docRef = doc(db, "handymen", user.uid);
+                const docSnap = await getDoc(docRef);
+
+                if (docSnap.exists()) {
+                    const userData = docSnap.data();
+
+                    // ✅ Display in multiple places
+                    welcomeName.textContent = `Welcome, ${userData.username.split(" ")[0]}`;
+                    // profileName.textContent = userData.username.split(" ")[0];
+                    email.textContent = userData.email;
+                    avatar.src = userData.avatar;
+                    profession.textContent = userData.jobTitle;
+                    specificSkill.textContent = userData.specificSkill;
+                    primarySkill.textContent = userData.primarySkill;
+
+                } else {
+                    console.log("No user data found");
+                }
+
+            } catch (error) {
+                console.log(error.message);
+            }
+        }
+    });
+
+
+
+
+    const logoutBtn = document.getElementById("logoutBtn");
+
+    logoutBtn.addEventListener("click", async () => {
+        await signOut(auth);
+        alert("Logged out successfully");
+        window.location.href = "handymanSignIn.html";
+    });
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+</body>
+</html>

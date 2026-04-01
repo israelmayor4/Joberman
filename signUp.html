@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./STYLES/signup.css">
+
+    <style>
+    
+
+    </style>
+</head>
+<body>
+
+    <div id="main-container">
+        <div id="background">
+            <img src="./IMAGES/Rectangle 259.png" alt="">
+
+            <div id="details-inspo">
+                <h1>Personal Details</h1>
+                <!-- <p>You are to enter your personal details to get started with your professional account.</p> -->
+
+                <div>
+                    <div class="stepper">
+                        <div class="steps">
+                
+                            <div class="step active">You are to enter your personal details to get started with your professional account</div>
+                            <div class="step">Step 2 Content</div>
+                            <div class="step">Step 3 Content</div>
+                            <div class="step">Step 4 Content</div>
+                        
+                        </div>
+                
+                        <div id="indicator">
+                            <button id="prev">◀</button>
+                
+                            <span id="stepIndicator">1 of 4</span>
+                    
+                            <button id="next">▶</button>
+                        </div>
+                
+                    </div>
+                
+                    
+                </div>
+            </div>
+        </div>
+            
+
+        <div id="form-cont">
+            <form action="" id="signUp">
+                <div class="head">
+                    <h1>LetFixIt</h1>
+                    <p>Already have an account? <a href="./signIn.html">Log In</a></p>
+                </div>
+
+                <h2>Get Started</h2>
+                <p style="margin-bottom: 24px; margin-top: 16px;">Let's help you get started with your professional account.</p>
+
+
+
+
+
+
+                <label style="display: block;">Name*</label>
+                <input type="text" id="username" placeholder="Enter your name" name="username" required><br>
+        
+                <label style="display: block;">Email*</label>
+                <input type="email" id="e-mail" placeholder="Enter your email" name="email" required><br>
+        
+                <label style="display: block;">Password*</label>
+                <input style="margin-bottom: 6px;" type="password" id="password" placeholder="Create a Password" name="password" required><br>
+                <p style="margin-bottom: 24px;">Must be at least 8 characters</p>
+        
+                <button style="margin-bottom: 16px;" type="submit">Create Account</button>
+                <button class="google-btn" type="button">
+                    <img src="./IMAGES/google-icon.png" alt="">
+                    Sign up with Google</button>
+            </form>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    <script type="module">
+        // Import the functions you need from the SDKs you need
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-app.js";
+
+        import { getAuth, createUserWithEmailAndPassword, sendEmailVerification } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js";
+
+        import { getFirestore, setDoc, doc } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-firestore.js";
+        // TODO: Add SDKs for Firebase products that you want to use
+        // https://firebase.google.com/docs/web/setup#available-libraries
+
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyDP-eWqV6o-I_vpWjwLy3_BMG3JvWxhWtU",
+            authDomain: "js-project-20686.firebaseapp.com",
+            projectId: "js-project-20686",
+            storageBucket: "js-project-20686.firebasestorage.app",
+            messagingSenderId: "174879293426",
+            appId: "1:174879293426:web:81025a483e3bac0a82f56b"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+
+        const db = getFirestore(app);
+
+        const auth = getAuth(app);
+
+
+        let signUp = document.getElementById('signUp');
+
+        signUp.addEventListener('submit', async (e)=>{
+        e.preventDefault();
+        
+            let username = signUp.username.value.trim();
+            let email = signUp.email.value.trim();
+            let password = signUp.password.value.trim();
+
+            const submitBtn = signUp.querySelector('button[type="submit"]');
+
+            submitBtn.disabled = true;
+
+            if (password.length < 8) {
+                alert("Password must be at least 8 characters");
+                return;
+            }
+     
+
+        try {
+            const userCredentials = await createUserWithEmailAndPassword(auth, email, password);
+
+            await sendEmailVerification(userCredentials.user);
+
+            await setDoc(doc(db, "users", userCredentials.user.uid), {
+                username,
+                email
+            });
+
+            alert("Signup successful! Check your email for verification.");
+            setTimeout(() => {
+                window.location.href = "signIn.html";
+            }, 1500);
+            
+            
+        } catch (error) {
+            if (error.code === 'auth/email-already-in-use') {
+                alert("Email already in use");
+            } else {
+                alert(error.message);
+            }
+            // console.log(error.message);
+            
+        } finally {
+            submitBtn.disabled = false;
+        }
+
+  });
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    let currentStep = 0;
+
+    const steps = document.querySelectorAll(".step");
+    const indicator = document.getElementById("stepIndicator");
+    const nextBtn = document.getElementById("next");
+    const prevBtn = document.getElementById("prev");
+
+    function showStep(index) {
+        steps.forEach((step, i) => {
+            step.classList.remove("active");
+            if (i === index) step.classList.add("active");
+        });
+
+        indicator.textContent = `${index + 1} of ${steps.length}`;
+
+        // Disable buttons at edges
+        prevBtn.disabled = index === 0;
+        nextBtn.disabled = index === steps.length - 1;
+    }
+
+    // Next button
+    nextBtn.addEventListener("click", () => {
+        if (currentStep < steps.length - 1) {
+            currentStep++;
+            showStep(currentStep);
+        }
+    });
+
+    // Previous button
+    prevBtn.addEventListener("click", () => {
+        if (currentStep > 0) {
+            currentStep--;
+            showStep(currentStep);
+        }
+    });
+
+    // Initialize
+    showStep(currentStep);
+    </script>
+</body>
+</html>
