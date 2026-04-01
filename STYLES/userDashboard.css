@@ -23,6 +23,9 @@ a {
 
 #nav-menu {
   padding: 32px 32px 0 32px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
   /* background-color: pink; */
 }
 
@@ -95,6 +98,7 @@ a {
   font-weight: 400;
   font-size: 14px;
   border: none;
+  outline: none;
   background-color: transparent;
 
 }
@@ -266,7 +270,8 @@ a {
 #main-cont > #content-body .content .second .user-cardCont {
   display: grid;
   grid-template-columns: auto auto;
-  gap: 20px;
+  column-gap: 20px;
+  row-gap: 28px;
 }
 
 
@@ -283,6 +288,7 @@ a {
   box-shadow: 0px 2px 1px 0px #196D6D0A;
   border-radius: 8px;
   padding: 16px;
+  background-color: white;
 }
 
 #main-cont > #content-body .content .second .user-cardCont .card .top {
@@ -465,6 +471,9 @@ a {
   background-color: white;
   border-radius: 8px;
   padding: 12px 8px;
+  position: sticky;
+  top: 0;
+  height: fit-content;
 
 }
 
