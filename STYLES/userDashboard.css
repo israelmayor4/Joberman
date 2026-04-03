@@ -160,12 +160,186 @@ a {
 
 #main-cont > .head .user{
   width: 256px;
+  display: grid;
+  grid-template-columns: 40px auto;
+  align-items: center;
+  gap: 24px;
 }
+
+
+#main-cont > .head .user .notification {
+  position: relative;
+}
+
+#main-cont > .head .user .notification img{
+  width: 40px;
+  height: 40px;
+}
+
+#main-cont > .head .user .notification .dropdown {
+
+  position: absolute;
+  top: 100%;
+  right: -20px;
+  border-radius: 20px;
+  opacity: 0;
+  display: none;
+  transform: translateY(10px);
+  /* transition: 0.2s ease; */
+  z-index: 1000;
+  min-width: 316px;
+
+
+
+  background: linear-gradient(112.91deg, rgba(255, 255, 255, 0.51) 3.51%, rgba(255, 255, 255, 0) 111.71%);
+  border: 1px solid;
+
+  border-image-source: linear-gradient(110.65deg, #FFFFFF 1.16%, rgba(255, 255, 255, 0.2) 100%);
+  backdrop-filter: blur(16px);
+
+  box-shadow: 8px 10px 16px 0px #0000000D;
+
+  padding: 24px 12px;
+
+
+
+  
+
+}
+
+#main-cont > .head .user .notification .dropdown .head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+#main-cont > .head .user .notification .dropdown .head h3 {
+  color: #101828;
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+#main-cont > .head .user .notification .dropdown .head h3 span {
+  padding: 4px;
+  background-color: #9C0E11;
+  border-radius: 50%;
+  color: #FFFFFF;
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 12px;
+
+}
+
+#main-cont > .head .user .notification .dropdown .head img {
+  width: 20px;
+  height: 20px;
+}
+
+#main-cont > .head .user .notification .dropdown .messages {
+  display: grid;
+  gap: 12px;
+}
+
+#main-cont > .head .user .notification .dropdown .messages .message {
+  background: linear-gradient(112.91deg, rgba(255, 255, 255, 0.7) 3.51%, rgba(255, 255, 255, 0.5) 111.71%);
+  border: 1px solid;
+
+  border-image-source: linear-gradient(110.65deg, #FFFFFF 1.16%, rgba(255, 255, 255, 0.2) 100%);
+
+  backdrop-filter: blur(50px);
+
+  box-shadow: 8px 10px 16px 0px #0000000D;
+
+  border-radius: 12px;
+  display: flex;
+  column-gap: 12px;
+  align-items: center;
+  padding: 10px 12px;
+
+
+}
+
+#main-cont > .head .user .notification .dropdown .messages .message > img {
+  width: 48px;
+  height: 54px;
+}
+
+#main-cont > .head .user .notification .dropdown .messages .message .content h3 {
+  color: #344054;
+  font-weight: 500;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+#main-cont > .head .user .notification .dropdown .messages .message .content h3 span {
+    color: #667085;
+    font-weight: 400;
+    font-size: 10px;
+
+
+
+
+
+
+
+
+    
+
+}
+
+#main-cont > .head .user .notification .dropdown .messages .message .content p {
+  color: #667085;
+  font-weight: 400;
+  font-size: 12px;
+}
+
+
+#main-cont > .head .user .notification .dropdown.active {
+  opacity: 1;
+  display: block;
+  transform: translateY(0);
+}
+
+
+
+
+
+/* #main-cont > .head .user .notification:hover .dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+} */
 
 #main-cont > .head .user .profile {
   box-shadow: 0px 2px 2px 0px #00000014;
   padding: 8px 8px 8px 16px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
 }
+
+#main-cont > .head .user .profile p {
+  color: #0D3737;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0%;
+
+}
+
+#main-cont > .head .user .profile .avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #136F63;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  font-weight: 900;
+}
+
 
 
 #main-cont > #content-body  {
@@ -241,6 +415,7 @@ a {
   display: grid;
   grid-template-columns: 200px auto;
   justify-content: space-between;
+  margin-bottom: 20px;
 
 }
 
@@ -260,11 +435,17 @@ a {
 
 #main-cont > #content-body .content .second .head .card-cont .card {
   display: flex;
+  align-items: center;
   gap: 12px;
   border: 1px solid #AAE2E2CC;
   border-radius: 4px;
   backdrop-filter: blur(32px);
   padding: 8px 22px;
+}
+
+#main-cont > #content-body .content .second .head .card-cont .card img {
+  width: 16px;
+  height: 16px;
 }
 
 #main-cont > #content-body .content .second .user-cardCont {
@@ -411,7 +592,9 @@ a {
 }
 
 #main-cont > #content-body .content .second .user-cardCont .card .btn {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 28px;
   justify-content: space-between;
 }
 
@@ -419,17 +602,21 @@ a {
   font-weight: 600;
   font-size: 12px;
   border-radius: 8px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
 #main-cont > #content-body .content .second .user-cardCont .card .btn .message{
   border: 1px solid #667085;
   background-color: white;
+  
 }
 
 #main-cont > #content-body .content .second .user-cardCont .card .btn .message a{
   display: flex;
   column-gap: 10px;
-  padding: 12px 22px;
+  padding: 12px 0px;
   color: #667085;
 }
 
@@ -447,7 +634,7 @@ a {
 #main-cont > #content-body .content .second .user-cardCont .card .btn .profile a{
   display: flex;
   column-gap: 10px;
-  padding: 12px 32px;
+  padding: 12px 0px;
   color: #F7F8F9;
 }
 
@@ -475,6 +662,107 @@ a {
   top: 0;
   height: fit-content;
 
+}
+
+#main-cont > #content-body .notices > div {
+  background: #F7F8F9;
+  box-shadow: 0px 2px 2px 0px #00000014;
+  padding: 12px 8px;
+  margin-bottom: 20px;
+}
+
+#main-cont > #content-body .notices > div h2 {
+  color: #082C28;
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: -4%;
+
+}
+
+#main-cont > #content-body .notices > div > .body {
+  margin-bottom: 72px;
+}
+
+#main-cont > #content-body .notices > div .body p {
+  margin-top: 40px;
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: -4%;
+  color: #667085;
+  text-align: center;
+}
+
+
+#main-cont > #content-body .notices .bookings .head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+#main-cont > #content-body .notices .bookings .head a {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: -4%;
+  color: #667085;
+  text-decoration: underline;
+}
+
+#main-cont > #content-body .notices .bookings .booking-update {
+  margin-bottom: 32px;
+}
+
+#main-cont > #content-body .notices .bookings .booking-update .head {
+  display: flex;
+  padding: 12px 28px;
+  justify-content: space-between;
+  border: 1px solid #AAE2E266;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+#main-cont > #content-body .notices .bookings .booking-update .head p {
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: -4%;
+  color: #667085;
+}
+
+#main-cont > #content-body .notices .bookings .booking-update .head p span {
+  padding: 8px;
+  background-color: white;
+  border-radius: 50%;
+  display: inline-block;
+  margin-left: 8px;
+}
+
+#main-cont > #content-body .notices .bookings .booking-update .body p {
+  text-align: center;
+  color: #667085;
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: -4%;
+
+}
+
+#main-cont > #content-body .notices .bookings  button {
+  background: #136F63;
+  display: flex;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  width: fit-content;
+  justify-self: center;
+  margin-bottom: 22px;
+}
+
+#main-cont > #content-body .notices .bookings  button a {
+  color: #F7F8F9;
+}
+
+#main-cont > #content-body .notices .notifications {
+  margin-bottom: 100px;
 }
 
 

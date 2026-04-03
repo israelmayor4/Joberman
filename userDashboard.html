@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HandyMan Dashboard</title>
+    <title>User Dashboard</title>
 
     <script src="https://kit.fontawesome.com/0905beb03b.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href=".//STYLES/userDashboard.css">
@@ -81,10 +81,55 @@
 
                 <div class="user">
                     <div class="notification">
+                        <img src="./IMAGES/notification.png" alt="">
 
+                        <div class="dropdown">
+                            <div class="head">
+                                <h3>Notifications <span>3</span></h3>
+                                <img class="closeBtn" src="./IMAGES/x.png" alt="">
+                            </div>
+
+                            <div class="messages">
+                                <div class="message">
+                                    <img src="./IMAGES/Avatar wrap.png" alt="">
+                                    <div class="content">
+                                        <h3>Justina Alani <span>2 mins ago</span></h3>
+                                        <p>Sent you a message</p>
+                                    </div>
+                                </div>
+
+                                <div class="message">
+                                    <img src="./IMAGES/Avatar wrap.png" alt="">
+                                    <div class="content">
+                                        <h3>Justina Alani <span>2 mins ago</span></h3>
+                                        <p>Sent you a message</p>
+                                    </div>
+                                </div>
+
+                                <div class="message">
+                                    <img src="./IMAGES/Avatar wrap.png" alt="">
+                                    <div class="content">
+                                        <h3>Justina Alani <span>2 mins ago</span></h3>
+                                        <p>Sent you a message</p>
+                                    </div>
+                                </div>
+
+
+                                <div class="message">
+                                    <img src="./IMAGES/Avatar wrap.png" alt="">
+                                    <div class="content">
+                                        <h3>Justina Alani <span>2 mins ago</span></h3>
+                                        <p>Sent you a message</p>
+                                    </div>
+                                </div>  
+                            </div>
+                        </div>
                     </div>
 
+
+
                     <div class="profile">
+                        <div id="profileAvatar" class="avatar"></div>
                         <p id="profileName"></p>
                         <i></i>
                     </div>
@@ -133,7 +178,7 @@
                             <h2>Top Handymen</h2>
 
                             <div class="card-cont">
-                                <div class="card">All (<span>0</span>)</div>
+                                <div class="card">All <span>(20)</span></div>
 
                                 <div class="card">
                                     <img src="./IMAGES/star.png" alt="">
@@ -538,16 +583,36 @@
                     <div class="bookings">
 
                         <div class="head">
-                            Bookings
+                            <h2>Bookings</h2>
+                            <a href="">View All</a>
                         </div>
+
+                        <div class="booking-update">
+                            <div class="head">
+                                <p>In Progress<span>( 0 )</span></p>
+                                <p>Scheduled<span>( 0 )</span></p>
+                            </div>
+
+                            <div class="body">
+                                <p>You have no bookings yet</p>
+                            </div>
+                        </div>
+
+                        <button><a href="">Book a Service</a></button>
                     </div>
 
                     <div class="new-message">
-
+                        <h2>New Messages</h2>
+                        <div class="body">
+                            <p>You do not have new message</p>
+                        </div>
                     </div>
 
                     <div class="notifications">
-
+                        <h2>Notifications</h2>
+                        <div class="body">
+                            <p>No notifications yet</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -616,6 +681,7 @@
     // Your elements
     const welcomeName = document.getElementById("welcomeName");
     const profileName = document.getElementById("profileName");
+    const profileAvatar = document.getElementById('profileAvatar');
 
     // 🔐 Check user
     onAuthStateChanged(auth, async (user) => {
@@ -635,6 +701,7 @@
                     // ✅ Display in multiple places
                     welcomeName.textContent = `Welcome, ${userData.username.split(" ")[0]}`;
                     profileName.textContent = userData.username.split(" ")[0];
+                    profileAvatar.textContent = profileName.textContent[0].toUpperCase();
 
                 } else {
                     console.log("No user data found");
@@ -645,6 +712,23 @@
             }
         }
     });
+
+
+
+
+
+    const icon = document.querySelector('.notification');
+    const dropdown = document.querySelector('.dropdown');
+    const closeBtn = document.querySelector('.closeBtn');
+
+    icon.addEventListener('click', function() {
+    dropdown.classList.add('active');
+    });
+
+    closeBtn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            dropdown.classList.remove('active');
+        });
 
 
 

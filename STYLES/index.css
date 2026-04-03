@@ -623,14 +623,18 @@ header #access {
 }
 
 #fifth .card-cont .card .btn {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 28px;
+  /* justify-content: space-between; */
 }
 
 #fifth .card-cont .card .btn button {
   font-weight: 600;
   font-size: 12px;
   border-radius: 8px;
+  display: flex;
+  justify-content: center;  
 }
 
 #fifth .card-cont .card .btn .message{
@@ -641,7 +645,7 @@ header #access {
 #fifth .card-cont .card .btn .message a{
   display: flex;
   column-gap: 10px;
-  padding: 12px 22px;
+  padding: 12px 0;
   color: #667085;
 }
 
@@ -659,7 +663,7 @@ header #access {
 #fifth .card-cont .card .btn .profile a{
   display: flex;
   column-gap: 10px;
-  padding: 12px 32px;
+  padding: 12px 0px;
   color: #F7F8F9;
 }
 

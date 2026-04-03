@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User-Service</title>
+
+    <script src="https://kit.fontawesome.com/0905beb03b.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href=".//STYLES/userDashboard.css">
+
+    <style>
+        /* body {
+            display: none;
+        } */
+    </style>
+</head>
+<body>
+
+    <div id="main-page">
+    
+    
+        <div id="nav-menu">
+            <h1>LetFixIt</h1>
+
+            <nav class="navbars">
+                <div>
+                    <img src="./IMAGES/Dashboard.png" alt="">
+                    <p>Dashboard</p>
+                </div>
+
+                <div>
+                    <img src="./IMAGES/service.png" alt="">
+                    <p>Services</p>
+                </div>
+
+                <div>
+                    <img src="./IMAGES/booking.png" alt="">
+                    <p>Bookings <span></span></p>
+                </div>
+
+                <div>
+                    <img src="./IMAGES/wallet.png" alt="">
+                    <p>Wallet</p>
+                </div>
+
+
+                <div>
+                    <img src="./IMAGES/Chat.png" alt="">
+                    <p>Conversation <span></span></p>
+                </div>
+
+                <div>
+                    <img src="./IMAGES/profile.png" alt="">
+                    <p>Profile</p>
+                </div>
+            </nav>
+
+
+            <div class="support">
+                <img src="./IMAGES/fi_headphones.png" alt="">
+                <p>Contact Support</p>
+            </div>
+
+            <button id="logoutBtn">
+                <img src="./IMAGES/logout.png" alt="">
+                Logout</button>
+
+
+        </div>
+
+
+    
+    
+    
+        <div id="main-cont">
+            <div class="head">
+                <div class="search-box">
+                    <input type="search" placeholder="Enter Search Keyword">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+                <div class="user">
+                    <div class="notification">
+
+                    </div>
+
+                    <div class="profile">
+                        <p id="profileName"></p>
+                        <i></i>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <div id="content-body">
+                <div class="content">
+                    <div class="first">
+                        <h1 id="welcomeName"></h1>
+                        <p>What would you like to fix today?</p>
+                
+                        <div class="job-status">
+                            <div class="card">
+                                <img src="./IMAGES/job.png" alt="">
+                                <div class="details">
+                                    <h2>0</h2>
+                                    <p>Jobs Completed</p>
+                                </div>
+                            </div>
+                
+                            <div class="card">
+                                <img src="./IMAGES/act-service.png" alt="">
+                                <div class="details">
+                                    <h2>0</h2>
+                                    <p>Active Service</p>
+                                </div>
+                            </div>
+                
+                            <div class="card">
+                                <img src="./IMAGES/wallet-bal.png" alt="">
+                                <div class="details">
+                                    <h2><img src="./IMAGES/tabler_currency-naira.png" alt="">0</h2>
+                                    <p>Wallet Balance</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="second">
+                        <div class="head">
+                            <h2>Top Handymen</h2>
+
+                            <div class="card-cont">
+                                <div class="card">All <span>(20)</span></div>
+
+                                <div class="card">
+                                    <img src="./IMAGES/star.png" alt="">
+                                    <p>Top Rated</p>
+                                </div>
+
+                                <div class="card">
+                                    <img src="./IMAGES/streamline-plump_electric-cord-1 (1).png" alt="">
+                                    <p>Electrical</p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="user-cardCont">
+
+                            <div class="card">
+                            
+                                <div class="top">
+                                    <img src="./IMAGES/Avatar.png" alt="">
+                                    <div class="img-det">
+                                        <h2>Ade Brown</h2>
+                                        <p>Professional Electrician</p>
+                                        <div class="rating">
+                                            <img src="./IMAGES/Star icon.png" alt="">
+                                            <h3>4.5</h3>
+                                            <p>(900 jobs)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                                <div class="jobs">
+                                    <button><a href="">AC Fix</a></button>
+                                    <button><a href="">Rewiring</a></button>
+                                    <button><a href="">Car Fix</a></button>
+                                    <button><a href="">1+ more</a></button>
+                                </div>
+                            
+                                <hr>
+                                <div class="location">
+                                    <img src="./IMAGES/location.png" alt="">
+                                    <p>Shomolu, Lokoja</p>
+                                </div>
+                                <div class="price">
+                                    <img src="./IMAGES/Vector.png" alt="">
+                                    <p><strong>47,000</strong>/hour</p>
+                                </div>
+                            
+                                <div class="btn">
+                                    <button class="message"><a href="">
+                                            <img src="./IMAGES/message.png" alt="">
+                                            Message
+                                        </a></button>
+                            
+                                    <button class="profile"><a href="">
+                                            <img src="./IMAGES/user.png" alt="">
+                                            View Profile
+                                        </a></button>
+                                </div>
+                            
+                            </div>
+
+
+
+
+                            <div class="card">
+                            
+                                <div class="top">
+                                    <img src="./IMAGES/Avatar.png" alt="">
+                                    <div class="img-det">
+                                        <h2>Ade Brown</h2>
+                                        <p>Professional Electrician</p>
+                                        <div class="rating">
+                                            <img src="./IMAGES/Star icon.png" alt="">
+                                            <h3>4.5</h3>
+                                            <p>(900 jobs)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                                <div class="jobs">
+                                    <button><a href="">AC Fix</a></button>
+                                    <button><a href="">Rewiring</a></button>
+                                    <button><a href="">Car Fix</a></button>
+                                    <button><a href="">1+ more</a></button>
+                                </div>
+                            
+                                <hr>
+                                <div class="location">
+                                    <img src="./IMAGES/location.png" alt="">
+                                    <p>Shomolu, Lokoja</p>
+                                </div>
+                                <div class="price">
+                                    <img src="./IMAGES/Vector.png" alt="">
+                                    <p><strong>47,000</strong>/hour</p>
+                                </div>
+                            
+                                <div class="btn">
+                                    <button class="message"><a href="">
+                                            <img src="./IMAGES/message.png" alt="">
+                                            Message
+                                        </a></button>
+                            
+                                    <button class="profile"><a href="">
+                                            <img src="./IMAGES/user.png" alt="">
+                                            View Profile
+                                        </a></button>
+                                </div>
+                            
+                            </div>
+
+
+                            <div class="card">
+                            
+                                <div class="top">
+                                    <img src="./IMAGES/Avatar.png" alt="">
+                                    <div class="img-det">
+                                        <h2>Ade Brown</h2>
+                                        <p>Professional Electrician</p>
+                                        <div class="rating">
+                                            <img src="./IMAGES/Star icon.png" alt="">
+                                            <h3>4.5</h3>
+                                            <p>(900 jobs)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                                <div class="jobs">
+                                    <button><a href="">AC Fix</a></button>
+                                    <button><a href="">Rewiring</a></button>
+                                    <button><a href="">Car Fix</a></button>
+                                    <button><a href="">1+ more</a></button>
+                                </div>
+                            
+                                <hr>
+                                <div class="location">
+                                    <img src="./IMAGES/location.png" alt="">
+                                    <p>Shomolu, Lokoja</p>
+                                </div>
+                                <div class="price">
+                                    <img src="./IMAGES/Vector.png" alt="">
+                                    <p><strong>47,000</strong>/hour</p>
+                                </div>
+                            
+                                <div class="btn">
+                                    <button class="message"><a href="">
+                                            <img src="./IMAGES/message.png" alt="">
+                                            Message
+                                        </a></button>
+                            
+                                    <button class="profile"><a href="">
+                                            <img src="./IMAGES/user.png" alt="">
+                                            View Profile
+                                        </a></button>
+                                </div>
+                            
+                            </div>
+
+
+
+                            <div class="card">
+                            
+                                <div class="top">
+                                    <img src="./IMAGES/Avatar.png" alt="">
+                                    <div class="img-det">
+                                        <h2>Ade Brown</h2>
+                                        <p>Professional Electrician</p>
+                                        <div class="rating">
+                                            <img src="./IMAGES/Star icon.png" alt="">
+                                            <h3>4.5</h3>
+                                            <p>(900 jobs)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                                <div class="jobs">
+                                    <button><a href="">AC Fix</a></button>
+                                    <button><a href="">Rewiring</a></button>
+                                    <button><a href="">Car Fix</a></button>
+                                    <button><a href="">1+ more</a></button>
+                                </div>
+                            
+                                <hr>
+                                <div class="location">
+                                    <img src="./IMAGES/location.png" alt="">
+                                    <p>Shomolu, Lokoja</p>
+                                </div>
+                                <div class="price">
+                                    <img src="./IMAGES/Vector.png" alt="">
+                                    <p><strong>47,000</strong>/hour</p>
+                                </div>
+                            
+                                <div class="btn">
+                                    <button class="message"><a href="">
+                                            <img src="./IMAGES/message.png" alt="">
+                                            Message
+                                        </a></button>
+                            
+                                    <button class="profile"><a href="">
+                                            <img src="./IMAGES/user.png" alt="">
+                                            View Profile
+                                        </a></button>
+                                </div>
+                            
+                            </div>
+
+
+
+                            <div class="card">
+                            
+                                <div class="top">
+                                    <img src="./IMAGES/Avatar.png" alt="">
+                                    <div class="img-det">
+                                        <h2>Ade Brown</h2>
+                                        <p>Professional Electrician</p>
+                                        <div class="rating">
+                                            <img src="./IMAGES/Star icon.png" alt="">
+                                            <h3>4.5</h3>
+                                            <p>(900 jobs)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                                <div class="jobs">
+                                    <button><a href="">AC Fix</a></button>
+                                    <button><a href="">Rewiring</a></button>
+                                    <button><a href="">Car Fix</a></button>
+                                    <button><a href="">1+ more</a></button>
+                                </div>
+                            
+                                <hr>
+                                <div class="location">
+                                    <img src="./IMAGES/location.png" alt="">
+                                    <p>Shomolu, Lokoja</p>
+                                </div>
+                                <div class="price">
+                                    <img src="./IMAGES/Vector.png" alt="">
+                                    <p><strong>47,000</strong>/hour</p>
+                                </div>
+                            
+                                <div class="btn">
+                                    <button class="message"><a href="">
+                                            <img src="./IMAGES/message.png" alt="">
+                                            Message
+                                        </a></button>
+                            
+                                    <button class="profile"><a href="">
+                                            <img src="./IMAGES/user.png" alt="">
+                                            View Profile
+                                        </a></button>
+                                </div>
+                            
+                            </div>
+
+                            <div class="card">
+                            
+                                <div class="top">
+                                    <img src="./IMAGES/Avatar.png" alt="">
+                                    <div class="img-det">
+                                        <h2>Ade Brown</h2>
+                                        <p>Professional Electrician</p>
+                                        <div class="rating">
+                                            <img src="./IMAGES/Star icon.png" alt="">
+                                            <h3>4.5</h3>
+                                            <p>(900 jobs)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                                <div class="jobs">
+                                    <button><a href="">AC Fix</a></button>
+                                    <button><a href="">Rewiring</a></button>
+                                    <button><a href="">Car Fix</a></button>
+                                    <button><a href="">1+ more</a></button>
+                                </div>
+                            
+                                <hr>
+                                <div class="location">
+                                    <img src="./IMAGES/location.png" alt="">
+                                    <p>Shomolu, Lokoja</p>
+                                </div>
+                                <div class="price">
+                                    <img src="./IMAGES/Vector.png" alt="">
+                                    <p><strong>47,000</strong>/hour</p>
+                                </div>
+                            
+                                <div class="btn">
+                                    <button class="message"><a href="">
+                                            <img src="./IMAGES/message.png" alt="">
+                                            Message
+                                        </a></button>
+                            
+                                    <button class="profile"><a href="">
+                                            <img src="./IMAGES/user.png" alt="">
+                                            View Profile
+                                        </a></button>
+                                </div>
+                            
+                            </div>
+
+                            <div class="card">
+                            
+                                <div class="top">
+                                    <img src="./IMAGES/Avatar.png" alt="">
+                                    <div class="img-det">
+                                        <h2>Ade Brown</h2>
+                                        <p>Professional Electrician</p>
+                                        <div class="rating">
+                                            <img src="./IMAGES/Star icon.png" alt="">
+                                            <h3>4.5</h3>
+                                            <p>(900 jobs)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                                <div class="jobs">
+                                    <button><a href="">AC Fix</a></button>
+                                    <button><a href="">Rewiring</a></button>
+                                    <button><a href="">Car Fix</a></button>
+                                    <button><a href="">1+ more</a></button>
+                                </div>
+                            
+                                <hr>
+                                <div class="location">
+                                    <img src="./IMAGES/location.png" alt="">
+                                    <p>Shomolu, Lokoja</p>
+                                </div>
+                                <div class="price">
+                                    <img src="./IMAGES/Vector.png" alt="">
+                                    <p><strong>47,000</strong>/hour</p>
+                                </div>
+                            
+                                <div class="btn">
+                                    <button class="message"><a href="">
+                                            <img src="./IMAGES/message.png" alt="">
+                                            Message
+                                        </a></button>
+                            
+                                    <button class="profile"><a href="">
+                                            <img src="./IMAGES/user.png" alt="">
+                                            View Profile
+                                        </a></button>
+                                </div>
+                            
+                            </div>
+
+
+                            <div class="card">
+                            
+                                <div class="top">
+                                    <img src="./IMAGES/Avatar.png" alt="">
+                                    <div class="img-det">
+                                        <h2>Ade Brown</h2>
+                                        <p>Professional Electrician</p>
+                                        <div class="rating">
+                                            <img src="./IMAGES/Star icon.png" alt="">
+                                            <h3>4.5</h3>
+                                            <p>(900 jobs)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                                <div class="jobs">
+                                    <button><a href="">AC Fix</a></button>
+                                    <button><a href="">Rewiring</a></button>
+                                    <button><a href="">Car Fix</a></button>
+                                    <button><a href="">1+ more</a></button>
+                                </div>
+                            
+                                <hr>
+                                <div class="location">
+                                    <img src="./IMAGES/location.png" alt="">
+                                    <p>Shomolu, Lokoja</p>
+                                </div>
+                                <div class="price">
+                                    <img src="./IMAGES/Vector.png" alt="">
+                                    <p><strong>47,000</strong>/hour</p>
+                                </div>
+                            
+                                <div class="btn">
+                                    <button class="message"><a href="">
+                                            <img src="./IMAGES/message.png" alt="">
+                                            Message
+                                        </a></button>
+                            
+                                    <button class="profile"><a href="">
+                                            <img src="./IMAGES/user.png" alt="">
+                                            View Profile
+                                        </a></button>
+                                </div>
+                            
+                            </div>
+
+                        </div>
+
+
+
+                    </div>
+                </div>
+
+                <div class="notices">
+                    <div class="bookings">
+
+                        <div class="head">
+                            <h2>Bookings</h2>
+                            <a href="">View All</a>
+                        </div>
+
+                        <div class="booking-update">
+                            <div class="head">
+                                <p>In Progress<span>( 0 )</span></p>
+                                <p>Scheduled<span>( 0 )</span></p>
+                            </div>
+
+                            <div class="body">
+                                <p>You have no bookings yet</p>
+                            </div>
+                        </div>
+
+                        <button><a href="">Book a Service</a></button>
+                    </div>
+
+                    <div class="new-message">
+                        <h2>New Messages</h2>
+                        <div class="body">
+                            <p>You do not have new message</p>
+                        </div>
+                    </div>
+
+                    <div class="notifications">
+                        <h2>Notifications</h2>
+                        <div class="body">
+                            <p>No notifications yet</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+
+
+
+
+
+
+
+
+        
+    
+    
+    
+    
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-app.js";
+
+  import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-firestore.js";
+
+  import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyDP-eWqV6o-I_vpWjwLy3_BMG3JvWxhWtU",
+    authDomain: "js-project-20686.firebaseapp.com",
+    projectId: "js-project-20686",
+    storageBucket: "js-project-20686.firebasestorage.app",
+    messagingSenderId: "174879293426",
+    appId: "1:174879293426:web:81025a483e3bac0a82f56b"
+  };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+
+    const auth = getAuth(app);
+
+    const db = getFirestore(app);
+
+    // Your elements
+    const welcomeName = document.getElementById("welcomeName");
+    const profileName = document.getElementById("profileName");
+
+    // 🔐 Check user
+    onAuthStateChanged(auth, async (user) => {
+        if (!user) {
+            window.location.href = "signIn.html";
+        } else {
+            document.body.style.display = "block";
+
+            try {
+                // 🔥 Get user document
+                const docRef = doc(db, "users", user.uid);
+                const docSnap = await getDoc(docRef);
+
+                if (docSnap.exists()) {
+                    const userData = docSnap.data();
+
+                    // ✅ Display in multiple places
+                    welcomeName.textContent = `Welcome, ${userData.username.split(" ")[0]}`;
+                    profileName.textContent = userData.username.split(" ")[0];
+
+                } else {
+                    console.log("No user data found");
+                }
+
+            } catch (error) {
+                console.log(error.message);
+            }
+        }
+    });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//   fullName.
+
+
+
+
+
+    const logoutBtn = document.getElementById("logoutBtn");
+
+    logoutBtn.addEventListener("click", async () => {
+        await signOut(auth);
+        alert("Logged out successfully");
+        window.location.href = "signIn.html";
+    });
+
+
+
+
+
+
+
+
+
+
+
+</script>
+
+
+</body>
+</html>
