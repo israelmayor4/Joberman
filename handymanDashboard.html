@@ -1,114 +1,455 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <title>User Profile</title>
-  <!-- <link rel="stylesheet" href="style.css"> -->
+    <meta charset="UTF-8">
+    <title>User Profile</title>
+    <link rel="stylesheet" href="./STYLES/handymanDashboard.css">
 </head>
+
 <body>
 
-  <div class="profile-card">
+    <div id="main-page">
 
-    <!-- <img id="avatar" src="https://via.placeholder.com/120" alt="User Avatar"> -->
 
-    <h2 id="welcomeName">John Doe</h2>
-    <img id="avatar" src="" alt="">
-    <p id="email"></p>
+        <div id="nav-menu">
+            <h1>LetFixIt</h1>
 
-    <div class="skills">
-        <p><strong>Profession:</strong> <span id="profession"></span></p>
-      <p><strong>Primary Skill:</strong> <span id="primarySkill"></span></p>
-      <p><strong>Specific Skill:</strong> <span id="specificSkill"></span></p>
+            <nav class="navbars">
+                <div>
+                    <img src="./IMAGES/Dashboard.png" alt="">
+                    <p>Dashboard</p>
+                </div>
+
+                <div>
+                    <img src="./IMAGES/job-av.png" alt="">
+                    <p>My Jobs <span></span></p>
+                </div>
+
+                <div>
+                    <img src="./IMAGES/Bag.png" alt="">
+                    <p>Schedule <span></span></p>
+                </div>
+
+                <div>
+                    <img src="./IMAGES/wallet.png" alt="">
+                    <p>Earning</p>
+                </div>
+
+
+                <div>
+                    <img src="./IMAGES/Chat.png" alt="">
+                    <p>Conversation <span></span></p>
+                </div>
+
+                <div>
+                    <img src="./IMAGES/profile.png" alt="">
+                    <p>Profile</p>
+                </div>
+            </nav>
+
+
+            <div class="support">
+                <img src="./IMAGES/fi_headphones.png" alt="">
+                <p>Contact Support</p>
+            </div>
+
+            <button id="logoutBtn">
+                <img src="./IMAGES/logout.png" alt="">
+                Logout</button>
+
+
+        </div>
+
+
+
+
+
+        <div id="main-cont">
+            <div class="head">
+                <div class="search-box">
+                    <input type="search" placeholder="Enter Search Keyword">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+                <div class="user">
+                    <div class="notification">
+                        <img src="./IMAGES/notification.png" alt="">
+
+                        <div class="dropdown">
+                            <div class="head">
+                                <h3>Notifications <span>3</span></h3>
+                                <img class="closeBtn" src="./IMAGES/x.png" alt="">
+                            </div>
+
+                            <div class="messages">
+                                <div class="message">
+                                    <img src="./IMAGES/Avatar wrap.png" alt="">
+                                    <div class="content">
+                                        <h3>Justina Alani <span>2 mins ago</span></h3>
+                                        <p>Sent you a message</p>
+                                    </div>
+                                </div>
+
+                                <div class="message">
+                                    <img src="./IMAGES/Avatar wrap.png" alt="">
+                                    <div class="content">
+                                        <h3>Justina Alani <span>2 mins ago</span></h3>
+                                        <p>Sent you a message</p>
+                                    </div>
+                                </div>
+
+                                <div class="message">
+                                    <img src="./IMAGES/Avatar wrap.png" alt="">
+                                    <div class="content">
+                                        <h3>Justina Alani <span>2 mins ago</span></h3>
+                                        <p>Sent you a message</p>
+                                    </div>
+                                </div>
+
+
+                                <div class="message">
+                                    <img src="./IMAGES/Avatar wrap.png" alt="">
+                                    <div class="content">
+                                        <h3>Justina Alani <span>2 mins ago</span></h3>
+                                        <p>Sent you a message</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="profile">
+                        <div id="profileAvatar" >
+                            <img id="avatar" src="" alt="">
+                        </div>
+                        <p id="profileName"></p>
+                        <i></i>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <div id="content-body">
+                <div class="content">
+                    <div class="first">
+                        <h1 id="welcomeName"></h1>
+                        <p>You have <span>3 new job requests</span> waiting for your response</p>
+
+                        <div class="job-status">
+                            <div class="card">
+                                <img src="./IMAGES/wallet-bal.png" alt="">
+                                <div class="details">
+                                    <h2><img src="./IMAGES/tabler_currency-naira.png" alt="">0</h2>
+                                    <p>This Month's Earnings</p>
+                                </div>
+                            </div>
+
+                            <div class="card">
+                                <img src="./IMAGES/act-service.png" alt="">
+                                <div class="details">
+                                    <h2>0</h2>
+                                    <p>Active Jobs</p>
+                                </div>
+                            </div>
+
+                            <div class="card">
+                                <img src="./IMAGES/job.png" alt="">
+                                <div class="details">
+                                    <h2>0</h2>
+                                    <p>Jobs Completed</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="second">
+                        <div class="head">
+                            <h2>New Job Requests</h2>
+
+                            <div class="card-cont">
+                                <a href="handymanJobs.html">View all <img src="./IMAGES/arrow-left.png" alt=""></a>
+                            </div>
+                        </div>
+
+
+                        <div class="user-cardCont">
+
+                            <div class="card">
+
+                                <div class="top">
+                                    <img src="./IMAGES/Avatar.png" alt="">
+                                    <div class="img-det">
+                                        <h2>Ade Brown</h2>
+                                        <p>House Wiring — Full rewire of 4-bedroom flat</p>
+                                    </div>
+                                </div>
+
+                                <div class="job-details">
+                                    <div class="location">
+                                        <img src="./IMAGES/location.png" alt="">
+                                        <p>Shomolu, Lokoja</p>
+                                    </div>
+
+                                    <div class="time">
+                                        <img src="./IMAGES/location.png" alt="">
+                                        <p>Today, 3:00 PM</p>
+                                    </div>
+
+                                    <div class="time-received">
+                                        <img src="./IMAGES/location.png" alt="">
+                                        <p>Sent 4 min ago</p>
+                                    </div>
+
+                                    <div class="price">
+                                        <img src="./IMAGES/Vector.png" alt="">
+                                        <p><strong>47,000</strong>/hour</p>
+                                    </div>
+                                </div>
+
+        
+                                <p class="issue">"All sockets in my master bedroom have stopped working after NEPA surge. Need urgent fix before evening."</p>
+
+                                <div class="btn">
+                                    <div class="left">
+                                        <button class="message"><a href="">
+                                                <img src="./IMAGES/message.png" alt="">
+                                                Message First
+                                            </a></button>
+                                    
+                                        <button class="accept-job"><a href="">
+                                                <img src="./IMAGES/charm_tick.png" alt="">
+                                                Accept Job</button>
+                                    </div>
+
+                                    <div class="right">
+                                        <button class="decline"><a href="">
+                                            <img src="./IMAGES/iconoir_cancel.png" alt="">
+                                            Decline
+                                        </a></button>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="card">
+
+                                <div class="top">
+                                    <img src="./IMAGES/Avatar.png" alt="">
+                                    <div class="img-det">
+                                        <h2>Ade Brown</h2>
+                                        <p>House Wiring — Full rewire of 4-bedroom flat</p>
+                                    </div>
+                                </div>
+
+                                <div class="job-details">
+                                    <div class="location">
+                                        <img src="./IMAGES/location.png" alt="">
+                                        <p>Shomolu, Lokoja</p>
+                                    </div>
+
+                                    <div class="time">
+                                        <img src="./IMAGES/location.png" alt="">
+                                        <p>Today, 3:00 PM</p>
+                                    </div>
+
+                                    <div class="time-received">
+                                        <img src="./IMAGES/location.png" alt="">
+                                        <p>Sent 4 min ago</p>
+                                    </div>
+
+                                    <div class="price">
+                                        <img src="./IMAGES/Vector.png" alt="">
+                                        <p><strong>47,000</strong>/hour</p>
+                                    </div>
+                                </div>
+
+        
+                                <p class="issue">"All sockets in my master bedroom have stopped working after NEPA surge. Need urgent fix before evening."</p>
+
+                                <div class="btn">
+                                    <div class="left">
+                                        <button class="message"><a href="">
+                                                <img src="./IMAGES/message.png" alt="">
+                                                Message First
+                                            </a></button>
+                                    
+                                        <button class="accept-job"><a href="">
+                                                <img src="./IMAGES/charm_tick.png" alt="">
+                                                Accept Job</button>
+                                    </div>
+
+                                    <div class="right">
+                                        <button class="decline"><a href="">
+                                            <img src="./IMAGES/iconoir_cancel.png" alt="">
+                                            Decline
+                                        </a></button>
+
+                                    </div>
+                                </div>
+
+                            </div>
+
+
+
+
+                            
+
+                        </div>
+
+
+
+                    </div>
+                </div>
+
+                <div class="notices">
+                    <div class="earnings">
+                        <h2>This Month Earning</h2>
+                       
+                        <p class="total-earn">&#8358;480,000</p>
+                        <p class="pending-pay">&#8358;138,000 pending payout</p>
+                    
+                        <button><a href=""><img src="./IMAGES/add.png" alt="">Request Payout</a></button>
+                    </div>
+
+                    <div class="job-request">
+
+                        <div class="head">
+                            <h2>Job Request</h2>
+                            <a href="">View All</a>
+                        </div>
+
+                        <div class="request-update">
+                            <div class="head">
+                                <p>In Progress<span>( 0 )</span></p>
+                                <p>Scheduled<span>( 0 )</span></p>
+                            </div>
+
+                            <div class="body">
+                                <p>You have no bookings yet</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="new-message">
+                        <h2>New Messages</h2>
+                        <div class="body">
+                            <p>You do not have new message</p>
+                        </div>
+                    </div>
+
+                    <div class="notifications">
+                        <h2>Notifications</h2>
+                        <div class="body">
+                            <p>No notifications yet</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     </div>
 
-  </div>
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-app.js";
 
-  <button style="padding: 12px;" id="logoutBtn">Log Out</button>
+        import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-firestore.js";
 
-  <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-app.js";
+        import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js";
+        // TODO: Add SDKs for Firebase products that you want to use
+        // https://firebase.google.com/docs/web/setup#available-libraries
 
-    import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-firestore.js";
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyDP-eWqV6o-I_vpWjwLy3_BMG3JvWxhWtU",
+            authDomain: "js-project-20686.firebaseapp.com",
+            projectId: "js-project-20686",
+            storageBucket: "js-project-20686.firebasestorage.app",
+            messagingSenderId: "174879293426",
+            appId: "1:174879293426:web:81025a483e3bac0a82f56b"
+        };
 
-    import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js";
-    // TODO: Add SDKs for Firebase products that you want to use
-    // https://firebase.google.com/docs/web/setup#available-libraries
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
 
-    // Your web app's Firebase configuration
-    const firebaseConfig = {
-        apiKey: "AIzaSyDP-eWqV6o-I_vpWjwLy3_BMG3JvWxhWtU",
-        authDomain: "js-project-20686.firebaseapp.com",
-        projectId: "js-project-20686",
-        storageBucket: "js-project-20686.firebasestorage.app",
-        messagingSenderId: "174879293426",
-        appId: "1:174879293426:web:81025a483e3bac0a82f56b"
-    };
+        const auth = getAuth(app);
 
-    // Initialize Firebase
-    const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
 
-    const auth = getAuth(app);
-
-    const db = getFirestore(app);
-
-    // Your elements
-    const welcomeName = document.getElementById("welcomeName");
-    const profileName = document.getElementById("profileName");
-    const email = document.getElementById('email');
-    const avatar = document.getElementById('avatar');
-    const profession = document.getElementById('profession');
-    const specificSkill = document.getElementById('specificSkill');
-    const primarySkill = document.getElementById('primarySkill');
+        // Your elements
+        const welcomeName = document.getElementById("welcomeName");
+        const profileName = document.getElementById("profileName");
+        const email = document.getElementById('email');
+        const avatar = document.getElementById('avatar');
+        const profession = document.getElementById('profession');
+        const specificSkill = document.getElementById('specificSkill');
+        const primarySkill = document.getElementById('primarySkill');
 
 
-    // 🔐 Check user
-    onAuthStateChanged(auth, async (user) => {
-        if (!user) {
-            window.location.href = "signIn.html";
-        } else {
-            document.body.style.display = "block";
+        // 🔐 Check user
+        onAuthStateChanged(auth, async (user) => {
+            if (!user) {
+                window.location.href = "signIn.html";
+            } else {
+                document.body.style.display = "block";
 
-            try {
-                // 🔥 Get user document
-                const docRef = doc(db, "handymen", user.uid);
-                const docSnap = await getDoc(docRef);
+                try {
+                    // 🔥 Get user document
+                    const docRef = doc(db, "handymen", user.uid);
+                    const docSnap = await getDoc(docRef);
 
-                if (docSnap.exists()) {
-                    const userData = docSnap.data();
+                    if (docSnap.exists()) {
+                        const userData = docSnap.data();
 
-                    // ✅ Display in multiple places
-                    welcomeName.textContent = `Welcome, ${userData.username.split(" ")[0]}`;
-                    // profileName.textContent = userData.username.split(" ")[0];
-                    email.textContent = userData.email;
-                    avatar.src = userData.avatar;
-                    profession.textContent = userData.jobTitle;
-                    specificSkill.textContent = userData.specificSkill;
-                    primarySkill.textContent = userData.primarySkill;
+                        // ✅ Display in multiple places
+                        welcomeName.textContent = `Welcome, ${userData.username.split(" ")[0]}`;
+                        profileName.textContent = userData.username.split(" ")[0];
+                        
+                        avatar.src = userData.avatar;
+                        // profession.textContent = userData.jobTitle;
+                        // specificSkill.textContent = userData.specificSkill;
+                        // primarySkill.textContent = userData.primarySkill;
+                        // email.textContent = userData.email;
 
-                } else {
-                    console.log("No user data found");
+                    } else {
+                        console.log("No user data found");
+                    }
+
+                } catch (error) {
+                    console.log(error.message);
                 }
-
-            } catch (error) {
-                console.log(error.message);
             }
-        }
-    });
+        });
 
 
 
 
-    const logoutBtn = document.getElementById("logoutBtn");
+        const logoutBtn = document.getElementById("logoutBtn");
 
-    logoutBtn.addEventListener("click", async () => {
-        await signOut(auth);
-        alert("Logged out successfully");
-        window.location.href = "handymanSignIn.html";
-    });
-
-
-
-
+        logoutBtn.addEventListener("click", async () => {
+            await signOut(auth);
+            alert("Logged out successfully");
+            window.location.href = "handymanSignIn.html";
+        });
 
 
 
@@ -117,6 +458,11 @@
 
 
 
-</script>
+
+
+
+
+    </script>
 </body>
+
 </html>

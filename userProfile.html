@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+    
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        .overlay {
+            display: grid;
+            grid-template-columns: 50% 50%;
+            
+        }
+
+        .overlay .transparent {
+            background: yellow;
+        }
+        .overlay .overlay-content{
+            width: 100%;
+            box-shadow: 0px 8px 8px -4px #10182808;
+            height: 100vh;
+
+        }
+
+        .overlay .overlay-content .close {
+            margin-block: 52px;
+            border-bottom: 1px solid #F2F4F7;
+            padding-inline: 24px;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay" id="profileOverlay">
+        <div class="transparent">
+
+        </div>
+        <div class="overlay-content">
+            <div class="close">
+                <img class="closeOverlayBtn" src="./IMAGES/close-square.png" alt="">
+            </div>
+
+            <div class="first">
+                <div class="top">
+                    <div class="left">
+                        <img src="" alt="">
+                        <div class="detail">
+                            <h2>Jackson Ray</h2>
+                            <p>Olawuyimayowa4@gmail.com</p>
+                        </div>
+                    </div>
+                
+                    <div class="right">
+                        <button class="message">
+                            <img src="./IMAGES/message.png" alt="">
+                            Message
+                        </button>
+                
+                        <button class="book">
+                            <img src="./IMAGES/clipboard-tick.png" alt="">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="services">
+                    <button>House Wiring</button>
+                    <button>Solar Installation</button>
+                    <button>Generator Repair</button>
+                    <button>Fault Finding</button>
+                    <button>AC Wiring</button>
+                    <button>Socket & Switch</button>
+                </div>
+            </div>
+            <!-- profile content will be injected here -->
+        </div>
+    </div>
+</body>
+</html>
