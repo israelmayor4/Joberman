@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>User Profile</title>
+    <script src="https://kit.fontawesome.com/0905beb03b.js" crossorigin="anonymous"></script>
     
     <style>
         *{
@@ -14,7 +15,7 @@
 
         .overlay {
             display: grid;
-            grid-template-columns: 50% 50%;
+            grid-template-columns: 44% 56%;
             
         }
 
@@ -25,14 +26,122 @@
             width: 100%;
             box-shadow: 0px 8px 8px -4px #10182808;
             height: 100vh;
-
         }
 
         .overlay .overlay-content .close {
-            margin-block: 52px;
+            margin-bottom: 24px;
             border-bottom: 1px solid #F2F4F7;
-            padding-inline: 24px;
+            display: flex;
+            justify-content: right;
+            padding: 12px;
         }
+
+        .overlay .overlay-content .close img {
+            width: 36px;
+            height: 36px;
+        }
+
+        .overlay .overlay-content .first {
+            background: linear-gradient(92.19deg, #136F63 -3.18%, #6DA8A0 47.04%, #DAA656 97.51%);
+            padding: 20px 24px;
+        }
+
+        .overlay .overlay-content .first .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+
+        .overlay .overlay-content .first .top .left {
+            display: flex;
+            column-gap: 24px;
+        }
+
+        .overlay .overlay-content .first .top .left img {
+            width: 60px;
+            height: 60px;
+        }
+
+        .overlay .overlay-content .first .top .left .detail h2 {
+            color: #FCFCFD;
+            font-weight: 500;
+            font-size: 20px;
+            letter-spacing: -4%;
+            font-family: Montserrat;
+            line-height: 32px;
+
+        }
+
+        .overlay .overlay-content .first .top .left .detail p {
+            color: #F9FAFB;
+            font-family: Inter;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 24px;
+
+        }
+
+        .overlay .overlay-content .first .top .right {
+            display: flex;
+            column-gap: 16px;
+        }
+
+        .overlay .overlay-content .first .top .right button {
+            display: flex;
+            align-items: center;
+            column-gap: 10px;
+            padding: 8px 28px;
+            border-radius: 8px;
+            font-family: Inter;
+            font-weight: 600;
+            font-size: 12px;
+            line-height: 100%;
+            letter-spacing: -4%;
+
+        }
+
+        .overlay .overlay-content .first .top .right button i {
+            font-size: 16px;
+        }
+
+        .overlay .overlay-content .first .top .right button img {
+            width: 16px;
+            height: 16px;
+        }
+
+        .overlay .overlay-content .first .top .right .message {
+            border: 1px solid #FCFCFD;
+            background: transparent;
+            color: #FCFCFD;
+        }
+
+        .overlay .overlay-content .first .top .right .book {
+            background: #136F63;
+            border: none;
+        }
+
+        .overlay .overlay-content .first .services{
+            display: flex;
+            column-gap: 4px;
+        }
+
+        .overlay .overlay-content .first .services button {
+            border: 1px solid #AAE2E280;
+            padding: 4px 8px;
+            background: transparent;
+            border-radius: 4px;
+            color: #FCFCFD;
+            font-family: Inter;
+            font-weight: 400;
+            font-size: 12px;
+            line-height: 20px;
+
+        }
+
+
+
+
     </style>
 </head>
 <body>
@@ -48,7 +157,7 @@
             <div class="first">
                 <div class="top">
                     <div class="left">
-                        <img src="" alt="">
+                        <img src="./IMAGES/Avatar profile photo.png" alt="">
                         <div class="detail">
                             <h2>Jackson Ray</h2>
                             <p>Olawuyimayowa4@gmail.com</p>
@@ -57,7 +166,7 @@
                 
                     <div class="right">
                         <button class="message">
-                            <img src="./IMAGES/message.png" alt="">
+                            <i class="fa-regular fa-message"></i>
                             Message
                         </button>
                 
